@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veterianaria</title>
+    <style>
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #d2e7c1;
+            color: #374151;
+            margin: 0; 
+
+        }
+        .sitio{
+            background-color: #b1ddb3;
+            padding: 15px 30px; 
+            border-bottom: 2px solid #aae6be;           
+            display: flex;
+            justify-content: space-between; 
+            align-items: center; 
+            gap: 20px; 
+        }
+
+        .logo img{
+            max-width: 150px; 
+            height: auto;
+            display: block;
+            
+        }
+        .sitio .titulo{
+            text-align: right;
+        }
+        
+        .sitio h1{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: rgb(11, 54, 11);
+            margin: 0 0 5px 0; 
+            font-size: 2.5rem; 
+
+        }
+        .sitio h2{
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            color: rgb(90, 104, 70);
+            margin: 0; 
+            font-weight: normal; 
+            font-size: 1.2rem;
+        }
+        .sito h3{
+            text-align: center;        }
+
+        .titulo a {
+           color: inherit; 
+           text-decoration: none;
+        }
+        .uno{
+    
+            padding: 1rem 0;
+            display: flex;
+            justify-content: center;
+        }
+        .uno ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap; 
+            justify-content: center;
+            gap: 1.5rem; 
+        }
+        .uno ul li {
+            padding: 0.75rem 1.25rem;
+            border-radius: 9999px; 
+            transition: background-color 0.3s ease-in-out, transform 0.2s ease;
+            cursor: pointer;
+            text-align: center;
+            width: 100%;
+            white-space: nowrap; 
+        }
+        .uno ul a {
+            text-decoration: none;
+            color: #fff; 
+            font-weight: 600;
+        }
+        .uno ul a li {
+            background-color: #4CAF50;
+            color: #fff; 
+        }
+        .uno ul a:hover li {
+            color: #000; 
+            box-shadow: 0 4px 6px rgba(255, 192, 203, 0.4);
+        }
+        .uno ul {
+                align-items: center;
+                gap: 6rem;
+            }
+
+        .uno ul li {
+                width: 100%;
+                max-width: 200px; 
+            }
+        .main{
+                max-width: 1200px;
+                margin: 0 auto;
+                padding: 0 1rem;
+                
+            }
+        .clientes{
+            display: flex;
+            flex-direction: column;
+            align-items: center; 
+            text-align: center;
+            }
+            .clientes img{
+                max-width: 100%;
+                height: auto;
+                border-radius: 1.5rem;
+                border: 3px solid #FFC0CB;
+                box-shadow: 0 8px 15px rgba(255, 192, 203, 0.4);
+                transition: transform 0.2s ease;
+            
+            }
+
+            .clientes img:hover{
+                transform: scale(1.02);
+            }
+            .historia{
+                background-color: #94f19b;
+                border-radius: 1.5rem;
+                padding: 2rem;
+                margin-top: 2rem;
+                text-align: center;
+
+            }
+        
+            .historia p {
+               max-width: 800px;
+               margin: 0 auto 1.5rem;
+               text-align: justify;
+            
+        }
+        .historia img {
+
+            max-width: 100%;
+            height: auto;
+            border-radius: 1rem;
+            border: 2px solid #4CAF50;
+            box-shadow: 0 4px 8px rgba(76, 175, 80, 0.3);
+            display: block;
+            margin: 0 auto;
+        }
+        .conta {
+            background-color: #e0f0bb;
+            padding: 2rem;
+            border-radius: 1.5rem;
+            margin-top: 2rem;
+        
+        }
+        .conta #subt {
+            text-align: center;
+        }
+        .conta h2.formulario {
+            color: #495846;
+            text-align: center;
+        }
+        .conta .campo {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 1rem;
+        }
+        .conta label {
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+        .conta input,
+        .conta textarea {
+            background-color: #8eaf90;
+            border: 1px solid #4CAF50;
+            border-radius: 0.5rem;
+            padding: 0.75rem;
+            color: #fff;
+            outline: none;
+            transition: border-color 0.2s ease;
+
+         }
+         .conta button {
+            background-color: #4CAF50;
+            color: #fff;
+            border: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 9999px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: background-color 0.3s ease;
+            margin-top: 1rem;
+        }
+
+        .conta button:hover {
+            background-color: #FFC0CB;
+            color: #000;
+        }
+
+        .tabla1 .tabla2{
+            width: 80%;
+            margin: auto;
+            border-collapse: collapse;
+            padding: 8px; 
+
+        }
+        .tabla1 td, .tabla2 td, .tabla1 th {
+            border: 10px solid transparent;
+            padding: 12px;
+            transition: all 0.3s ease-in-out;
+            vertical-align: top; 
+        }
+        .tabla1 th, .tabla2 th {
+             border: none; 
+        }
+
+        .tabla1 img, .tabla2 img {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 0.75rem; 
+            transition: opacity 0.3s ease;
+        }
+          
+        .tabla1 a:hover img, .tabla2 a:hover img {
+            opacity: 0.5;
+        }
+        
+        .tabla1 td a img {
+            opacity: 1;
+        }
+        
+        .tabla1 td a:hover img {
+            opacity: 0.7;
+        }
+
+        .cuida{
+            background-color: rgb(238, 230, 226);
+            color: #44493f;
+            padding: 1rem;
+            border-radius: 0.75rem 0.75rem 0 0;
+            text-align: center;
+        
+        }
+        .cuida:hover{
+            background-color: rgb(238, 230, 226);
+            color: #2fa135;
+        }
+         .galeria {
+            background-color: rgb(238, 230, 226);
+            color: #44493f;
+            padding: 1rem;
+            border-radius: 0.75rem 0.75rem 0 0;
+            text-align: center;
+        }
+       
+
+.pie{
+    background-color: #cdf7dc; 
+    border-bottom: 1px solid #bbf7d0; 
+    text-align: center;
+    padding: 20px;
+}
+
+    </style>
+
+</head>
+
+<body>
+
+    <header class="sitio">
+        <div class="titulo">
+    <a href="index.html"><h1>CORAZÓN ANIMAL</h1></a>
+    <h2>Armonía Vet</h2>
+    <h2>Clinica Veterinaria</h2>
+    <h3>“Donde las mascotas encuentran cariño y salud.”</h3>
+</div>
+    <section class="logo">
+        <img src="img/logo.jpeg" alt="logo de la empresa" width="200px">
+    </section>
+   </header>
+
+
+
+    <nav class="uno">
+
+        <ul>
+
+            <a href="index.html"><li>🐾Inicio</li></a>
+            <a href="servicios"><li>🐾Servicios</li></a>
+            <a href="domicilios"><li>🐾Domicilios</li></a>
+            <a href="historia"><li>🐾Nosotros</li></a>
+            <a href="contacto"><li>🐾Contáctanos</li></a>
+
+        </ul>
+
+            </nav>
+
+<hr>
+
+    <main class="main">
+        <section class="clientes">
+
+        <a href="index.html"><h2>Nuestro Clientes</h2></a>
+        <a href="index.html"><img src="img/header.gif" alt="clientes" width="1000px"></a>
+         </section>
+
+<hr>
+
+        <section class="historia">
+    <h2>🌿 Historia de Corazón Animal</h2>
+    <P>
+Todo comenzó con un profundo amor por los animales. La fundadora de Corazón Animal siempre soñó con un lugar donde los perros, gatos y también las aves silvestres encontraran cuidado, respeto y una segunda oportunidad.
+La idea nació tras rescatar a un perro callejero herido y a un ave silvestre caída de su nido. En ambos casos, lo que hizo la diferencia no fue solo la medicina, sino la dedicación y el cariño. Ese momento encendió una misión clara: crear un espacio donde cada ser vivo sea tratado con amor y dignidad, desde los animales de compañía hasta los más pequeños y frágiles de la naturaleza.
+Con esfuerzo, preparación y la unión de profesionales apasionados, se abrió Corazón Animal. Un lugar que no solo cura, sino que también educa, protege y acompaña a las familias que ven a sus mascotas como parte esencial de su vida.
+Hoy, Corazón Animal es más que una veterinaria: es un símbolo de cuidado, compromiso y esperanza para quienes creen que los animales merecen un futuro lleno de salud y amor.
+
+    </P>
+    <img src="img/galeria1 (8).jpeg" alt="historia" width="300">
+    </section>
+
+    <hr>
+
+    <section class="tabla1">
+        <h2 class="cuida">Contenido para el cuidado de tu mascota</h2>
+    <table>
+    <tbody>
+                    <th>🏥Clínica Veterinaria 24 horas cerca de mí: Punto Vet, veterinaria en el sector estadio, en Medellín.</th>
+                    <th>💉Parvovirus Canino: Una Amenaza Silenciosa que Requiere Atención Urgente las 24 Horas</th>
+                    <th>💊Cuida a tus Mascotas en Navidad: Medicina Preventiva Veterinaria contra la Pólvora</th>
+                 <tr>
+
+                     <td><a href="clinica"> <img src="img/perro+veterinario.jpeg" alt="veterinario" width="200px"></a></td>
+                     <td><a href="familia"> <img src="img/familia.jpeg" alt="familia" width="200px"></a></td>
+                     <td><a href="amimales"> <img src="img/perro+gato.jpeg" alt="animales" width="200px"></a></td>
+                 </tr>
+            </tbody>
+            </table>
+            <hr>
+
+
+                <section class="tabla2">
+                <h2 class="galeria">GALERIA</h2>
+                <table >
+                <tbody>
+                    <tr>
+                        <td><img src="img/galeria1 (1).jpeg" alt="imagen1"width="300px"></td>
+                        <td><img src="img/galeria1 (2).jpeg" alt="imagen2"width="300px"></td>
+                        <td><img src="img/galeria1 (3).jpeg" alt="imagen3"width="300px"></td>
+                    </tr>  
+                    <tr>
+
+                        <td><img src="img/galeria1 (4).jpeg" alt="imagen4"width="300px"></td>
+                        <td><img src="img/galeria1 (5).jpeg" alt="imagen5"width="300px"></td>
+                        <td><img src="img/galeria1 (6).jpeg" alt="imagen6"width="300px"></td>
+                    </tr>
+                </tbody>
+             </table>
+        </section>
+<hr>
+
+   <section class="conta">
+   <h2 class="formulario">CONTACTANOS</h2>
+        <p id="subt">
+            ¡Envíanos un mensaje! Estaremos encantados de ayudarte.
+        </p>
+
+<div class="campo">
+
+             <label for="nombre">Nombre Completo</label>
+             <input type="text" id="nombre" name="nombre" placeholder="Digite su nombre" required>
+        </div>
+<div class="campo">
+
+             <label for="telefono">Telefono</label>
+             <input type="telefono" id="telefono" name="telefono" placeholder="Ingrese su telefono">
+        </div>        
+
+<div class="campo">
+             <label for="email">Email</label>
+             <input type="email"id="email" name="email" placeholder="Ingrese su Correo" required>
+        </div>
+
+<div class="campo">
+            <label for="asunto">Asunto</label>
+            <input type="texto" id="asunto" name="asunto" placeholder="" required>
+        </div>
+
+        <div class="campo">
+            <label for="Mensaje">Mensaje</label>
+            <textarea name="Mensaje" id="Mensaje"></textarea>
+        </div>
+
+        <div>
+        <input type="checkbox" id="vehicle1" name="vehicle1" value="Bike">
+        <label for="vehicle1"> Acepto las políticas de privacidad del sitio web.</label><br>
+        </div>
+
+     <button type="submit">Enviar</button>
+        </form>
+   </section>        
+    </main>
+
+       <footer class="pie">
+        <p> 2025 Corazón Animal. Todos los derechos reservados.</p>
+       </footer>
+</body>
+
+</html>
